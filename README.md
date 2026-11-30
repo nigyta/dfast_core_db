@@ -38,3 +38,7 @@ reference_util.py formatdb -i DFAST-default.ref        # GHOSTX and BLAST indexe
 ```
 
 Every release carries all files, so `releases/latest/download/<file>` always works.
+
+## License
+
+The databases are distributed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) (see [LICENSE](LICENSE)). The protein sequences and their annotations are derived from public databases such as RefSeq and UniProtKB.
